@@ -1,0 +1,19 @@
+{
+  "name": "evinor",
+  "owner": {
+    "name": "Evinor",
+    "url": "https://evinor.ai"
+  },
+  "metadata": {
+    "description": "Official Evinor plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "evinor",
+      "source": "./evinor",
+      "description": "Search real-world incidents, watch companies with beats, get alerted through sensors, and file structured event reports from Claude Code.",
+      "category": "data",
+      "homepage": "https://docs.evinor.ai/mcp"
+    }
+  ]
+}

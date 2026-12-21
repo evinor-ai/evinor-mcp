@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.evinor/mcp",
+  "title": "Evinor",
+  "description": "Search real-world incidents, watch beats for new events, and file structured event reports.",
+  "websiteUrl": "https://docs.evinor.ai/mcp",
+  "icons": [
+    {
+      "src": "https://evinor.ai/icons/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "0.6.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@evinor/mcp",
+      "version": "0.6.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "EVINOR_API_KEY",
+          "description": "Evinor API key (starts with evnr_live_). Create one at https://evinor.ai.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.evinor.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Evinor API key as a bearer token.",
+          "value": "Bearer {evinor_api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "evinor_api_key": {
+              "description": "Evinor API key (starts with evnr_live_).",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

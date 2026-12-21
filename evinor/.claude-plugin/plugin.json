@@ -1,0 +1,19 @@
+{
+  "name": "evinor",
+  "version": "0.1.0",
+  "description": "Search real-world incidents, watch companies with beats, get alerted through sensors, and file structured event reports. Connects Claude to the hosted Evinor MCP server.",
+  "author": {
+    "name": "Evinor",
+    "url": "https://evinor.ai"
+  },
+  "homepage": "https://docs.evinor.ai/mcp",
+  "license": "MIT",
+  "keywords": [
+    "evinor",
+    "incidents",
+    "third-party-risk",
+    "supplier-risk",
+    "events",
+    "mcp"
+  ]
+}

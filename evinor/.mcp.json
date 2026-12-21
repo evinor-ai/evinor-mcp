@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "evinor": {
+      "type": "http",
+      "url": "https://api.evinor.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EVINOR_API_KEY}"
+      }
+    }
+  }
+}
